@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Enviroment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+## Vim
+*.swp
+*.swo
+*.swn
